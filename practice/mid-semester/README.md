@@ -28,15 +28,15 @@ _(Jelaskan bagian ini secara lengkap dan jelas, hindari menulis terlalu singkat)
 
 ---
 
-### BAB 2: FITUR & TAMPILAN MOCKUP (FIGMA)
+### ~~BAB 2: FITUR & TAMPILAN MOCKUP (FIGMA)~~
 
-Tampilkan **fitur-fitur** yang ada di aplikasi kalian _(jumlah fitur bebas, sesuaikan dengan yang sudah kalian desain di Figma)_.
+~~Tampilkan **fitur-fitur** yang ada di aplikasi kalian _(jumlah fitur bebas, sesuaikan dengan yang sudah kalian desain di Figma)_.~~
 
-Format penulisannya cukup seperti ini:
+~~Format penulisannya cukup seperti ini:~~
 
-- **Nama Fitur:** [Tuliskan nama fiturnya]
-- **Penjelasan:** Penjelasan fungsi fitur tersebut dan kegunaannya bagi pengguna.
-- **Tampilan Visual:** Tempelkan _screenshot_ layar Figma terkait.
+~~- **Nama Fitur:** [Tuliskan nama fiturnya]~~
+~~- **Penjelasan:** Penjelasan fungsi fitur tersebut dan kegunaannya bagi pengguna.~~
+~~- **Tampilan Visual:** Tempelkan _screenshot_ layar Figma terkait.~~
 
 ---
 
