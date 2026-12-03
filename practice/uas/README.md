@@ -32,7 +32,7 @@ Setiap kelompok wajib menyiapkan dan membawa seluruh item berikut saat hari pres
 
 ## 2. Ketentuan Teknis Presentasi
 
-  * **Format:** Presentasi per kelompok.
+  * **Format:** Presentasi per kelompok, kelompok lain di luar atau boleh melakukan aktivitas lain.
   * **Waktu Mulai:** **08.00 WIB** (harap seluruh kelompok hadir tepat waktu sebelum sesi dimulai).
   * **Alokasi Waktu:** **Maksimal 10 menit** per kelompok (sudah mencakup presentasi dan tanya jawab).
   * **Cakupan Penilaian**: **Ide, kerativitas, Penjelasan, Pemahaman**
