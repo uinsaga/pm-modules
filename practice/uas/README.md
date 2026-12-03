@@ -42,10 +42,10 @@ Setiap kelompok wajib menyiapkan dan membawa seluruh item berikut saat hari pres
 ## 3. Jadwal Presentasi per Kelas
 
 | Kelas | Hari Pelaksanaan | Jam Mulai |
-| --- | --- | --- |
-| **3C** | Senin | 08.00 WIB |
-| **3B** | Selasa | 08.00 WIB |
-| **3A** | Rabu | 08.00 WIB |
+| --- | --- | --- | --- |
+| **3C** | Senin | 08.00 WIB | 7 Des |
+| **3B** | Selasa | 08.00 WIB | 8 Des |
+| **3A** | Rabu | 08.00 WIB | 9 Des |
 
 ---
 
