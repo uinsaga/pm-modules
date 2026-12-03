@@ -34,7 +34,7 @@ Setiap kelompok wajib menyiapkan dan membawa seluruh item berikut saat hari pres
 
   * **Format:** Presentasi per kelompok.
   * **Waktu Mulai:** **08.00 WIB** (harap seluruh kelompok hadir tepat waktu sebelum sesi dimulai).
-  * **Alokasi Waktu:** **Maksimal 10 menit** per kelompok (sudah mencakup presentasi dan tanya jawab). Manajemen waktu akan dijaga ketat agar seluruh kelompok kebagian giliran.
+  * **Alokasi Waktu:** **Maksimal 10 menit** per kelompok (sudah mencakup presentasi dan tanya jawab).
   * **Cakupan Penilaian**: **Ide, kerativitas, Penjelasan, Pemahaman**
 
 ---
